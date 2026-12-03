@@ -387,7 +387,7 @@ if(finishButton)finishButton.addEventListener("click",()=>{
     return items;
   },[]);
   try{
-    sessionStorage.setItem("art-of-advertising:attempt-result:v1",JSON.stringify({score,total:questions.length,wrongAnswers}));
+    sessionStorage.setItem("world-of-plastic:attempt-result:v1",JSON.stringify({score,total:questions.length,wrongAnswers}));
     window.location.assign("./results.html");
   }catch(_){
     $("#quiz-result").textContent="تعذر فتح صفحة النتيجة. يرجى السماح بتخزين الجلسة في المتصفح ثم المحاولة مجددًا.";
