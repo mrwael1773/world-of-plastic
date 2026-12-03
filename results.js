@@ -1,6 +1,6 @@
 (() => {
 "use strict";
-const storageKey="art-of-advertising:attempt-result:v1";
+const storageKey="world-of-plastic:attempt-result:v1";
 const unavailable=document.querySelector("#result-unavailable");
 const content=document.querySelector("#result-content");
 let raw=null;
